@@ -1,0 +1,2 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+digest  USERNAME="admin" ,realm="SmallTV",,nonce=00001388aabbccddeeff00112233445566778899,	uri="/",opaque="x",stale=true,response="FEDCBA9876543210FEDCBA9876543210",QOP="auth",NC=00000002,cnonce="a b,c=d"
